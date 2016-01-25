@@ -1,6 +1,6 @@
 # Bienvenidos a Perla del Lago!
 
-* Integrantes Junta Vecinal
+* [Integrantes Junta Vecinal](https://github.com/nbuttarelli/perla-del-lago/wiki/Integrantes-Junta-Vecinal)
 * Comisión Junta Vecinal
 * Teléfonos Útiles
 * Mapa de Loteo
