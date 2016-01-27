@@ -1,4 +1,3 @@
-# Tareas Pendientes
 * Adosar al acta presentación de comisión firmada por Rafaela
 * Presentar nota pidiendo los inspectores de tránsito para el fin de semana del Cosquín y Cosquín Rock en los horarios picos.
 * Presentar nota de pedido de análisis de agua con presupuesto - Descargar presupuesto [aquí](https://drive.google.com/file/d/0B6KPgWZ05AHcblNhSnJuSC1LNEE/view?usp=sharing)
