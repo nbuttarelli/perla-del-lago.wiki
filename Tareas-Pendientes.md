@@ -8,3 +8,7 @@
 * Dársenas: Presentar nota a la comuna. Presentar nota a la otra comisión vecinal de San Roque (Renacer). Salir a buscar firmas con las planillas.
 * Internet: Buscar 10 vecinos que estén interesados en adquirir el servicio para realizar reunión con la empresa Lescom a fin de que los vecinos conozcan los detalles del servicio y sus costos. A grandes rasgos son: $1800 de instalación + servicio mensual. El costo mensual es de $390 por 1 Mb o $450 por 2 Mb. El señor José estaba dispuesto a hacer promosión del servicio para encontrar vecinos interesados.
 * Mapas
+** Conseguir plano de Perla del Lago - Miguel dijo que tenía uno.
+** Conseguir voluntarios para recorrer las calles y obtener la siguiente información:
+*** Luminaria, donde están, cuáles funcionan, cuáles no, cuáles fallan.
+*** Baches, tomar fotografías de los peores baches.
